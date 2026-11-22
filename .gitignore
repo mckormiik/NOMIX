@@ -1,0 +1,8 @@
+# Only the code is published. Everything else in this folder stays local:
+# research papers, budgets, the financial model and application drafts.
+/*
+!/.gitignore
+!/README.md
+!/nomix-labs/
+!/nomix_photometer/
+!/nomix_reader_v02/

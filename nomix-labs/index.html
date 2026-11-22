@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nomix — карманный тест сахара для напитков</title>
+  <meta name="description" content="Nomix — карманный тест сахара для напитков. Капля, три минуты, ответ в граммах. Прототип в разработке.">
+  <meta property="og:title" content="Nomix — сколько сахара в твоём стакане?">
+  <meta property="og:description" content="Карманный тест сахара для напитков. Капля, три минуты, ответ в граммах. Прототип в разработке.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#2E3FE8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header" id="top">
+  <div class="container header__row">
+    <a class="logo" href="#top" aria-label="Nomix">
+      <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6 21.4 9.4 17.8 20.4H6.2L2.6 9.4Z" fill="currentColor" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
+      <span class="logo__word">Nomix</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="#how" data-i18n="nav.how">Как работает</a>
+      <a href="#business" data-i18n="nav.business">Для бизнеса</a>
+      <a href="#team" data-team-link data-i18n="nav.team">Команда</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn--primary btn--sm header__cta" href="#waitlist"><span data-i18n="nav.cta">Лист ожидания</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ru" class="is-active">RU</button>
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" disabled title="Скоро">KZ</button>
+    </div>
+    <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow eyebrow--dot">Pocket drink analyzer · 01</p>
+      <h1 class="h1"><span data-i18n="hero.h1a">Сколько сахара</span><br><span data-i18n="hero.h1b">в твоём</span> <em data-i18n="hero.h1c">стакане?</em></h1>
+      <p class="lead" data-i18n="hero.lead">Nomix — карманный тест сахара для напитков. Капля, три минуты, ответ в граммах.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#waitlist"><span data-i18n="hero.cta1">Встать в лист ожидания</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--ghost" href="#how"><span data-i18n="hero.cta2">Как это работает</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <p class="hero__status">
+        <svg class="ico ico--accent" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span><span data-i18n="hero.status1">Прототип в разработке.</span><br><strong data-i18n="hero.status2">Первые наборы — 2027.</strong></span>
+      </p>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <span class="chip chip--concept" data-i18n="concept">Концепт</span>
+      <span class="bubble"><svg class="ico ico--accent" viewBox="0 0 24 24"><path d="M12 3s6 6.2 6 10.5a6 6 0 0 1-12 0C6 9.2 12 3 12 3Z"/></svg></span>
+      <div class="device">
+        <div class="device__brand"><svg viewBox="0 0 24 24"><path d="M12 2.6 21.4 9.4 17.8 20.4H6.2L2.6 9.4Z" fill="currentColor" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>Nomix</div>
+        <div class="device__screen">
+          <span class="device__label" data-i18n="sugar">Сахар</span>
+          <span class="device__value">8.4</span>
+          <span class="device__unit" data-i18n="unit">г / 100 мл</span>
+          <span class="verdict verdict--warn">Warn</span>
+        </div>
+        <div class="device__slot"></div>
+      </div>
+      <div class="cartridge"><span></span></div>
+      <div class="sample">
+        <div class="sample__top"><span data-i18n="sample">Образец 01</span><span class="verdict verdict--warn verdict--soft">Warn</span></div>
+        <div class="sample__value">8.4 <small data-i18n="unit">г / 100 мл</small></div>
+        <div class="scale"><i></i><i></i><i></i></div>
+        <div class="sample__note" data-i18n="sample.note">Пример результата</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="problem">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow" data-i18n="problem.eyebrow">Проблема</p>
+        <h2 class="h2" data-i18n="problem.h2">«Без сахара» в кафе<br>никто не проверяет</h2>
+      </div>
+      <p class="section__aside" data-i18n="problem.aside">Этикетки нет, рецепт меняется, а доверять приходится обещанию.</p>
+    </div>
+    <div class="cards cards--3">
+      <article class="card">
+        <span class="card__num">01</span>
+        <span class="card__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h9v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2ZM15 8h2.5a1.5 1.5 0 0 1 0 5H15"/></svg></span>
+        <h3 class="h3" data-i18n="problem.c1t">Сироп в «sugar-free» латте</h3>
+        <p data-i18n="problem.c1d">Вы не видите, какой сироп добавили и сколько.</p>
+      </article>
+      <article class="card">
+        <span class="card__num">02</span>
+        <span class="card__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.2 6 10.5a6 6 0 0 1-12 0C6 9.2 12 3 12 3Z"/></svg></span>
+        <h3 class="h3" data-i18n="problem.c2t">Фреш и лимонад без этикетки</h3>
+        <p data-i18n="problem.c2d">Состав напитка не помещается на стакане.</p>
+      </article>
+      <article class="card">
+        <span class="card__num">03</span>
+        <span class="card__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M7.5 15h9"/></svg></span>
+        <h3 class="h3" data-i18n="problem.c3t">Лабораторный анализ: дни и $50–150</h3>
+        <p data-i18n="problem.c3d">Точно, но недоступно для ежедневного решения.</p>
+      </article>
+    </div>
+    <div class="stat">
+      <div class="stat__num">575&nbsp;000+</div>
+      <div class="stat__text">
+        <p data-i18n="stat.text">зарегистрированных пациентов с диабетом в Казахстане</p>
+        <small data-i18n="stat.src">Министерство здравоохранения РК, на 1 октября 2026 года</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="how">
+  <div class="container how">
+    <div>
+      <p class="eyebrow" data-i18n="how.eyebrow">Как это работает</p>
+      <h2 class="h2" data-i18n="how.h2">Три шага.<br>Один понятный ответ.</h2>
+      <p class="muted" data-i18n="how.sub">Минимум действий — измерительная логика остаётся внутри устройства.</p>
+      <ol class="steps">
+        <li><span class="steps__n">01</span><svg class="ico ico--accent" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.2 6 10.5a6 6 0 0 1-12 0C6 9.2 12 3 12 3Z"/></svg><span data-i18n="how.s1">Капни 1 мл напитка на картридж.</span></li>
+        <li><span class="steps__n">02</span><svg class="ico ico--accent" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3M7.5 15h9"/></svg><span data-i18n="how.s2">Фермент окрашивает пробу, ридер меряет цвет.</span></li>
+        <li><span class="steps__n">03</span><svg class="ico ico--accent" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg><span data-i18n="how.s3">Приложение показывает граммы и PASS / WARN / FAIL.</span></li>
+      </ol>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="phone__notch"></div>
+      <div class="phone__bar"><span class="phone__brand"><svg viewBox="0 0 24 24"><path d="M12 2.6 21.4 9.4 17.8 20.4H6.2L2.6 9.4Z" fill="currentColor" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>Nomix</span><span class="phone__dots">•••</span></div>
+      <p class="phone__label" data-i18n="phone.label">Образец · демо</p>
+      <div class="phone__drop"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3s6 6.2 6 10.5a6 6 0 0 1-12 0C6 9.2 12 3 12 3Z"/></svg></div>
+      <span class="verdict verdict--warn verdict--soft">Warn</span>
+      <div class="phone__value">8.4</div>
+      <p class="phone__unit" data-i18n="phone.unit">г сахара / 100 мл</p>
+      <div class="scale scale--marker"><i></i><i></i><i></i></div>
+      <p class="phone__note" data-i18n="phone.note">Это пример значения, не реальное измерение.</p>
+      <span class="chip chip--concept" data-i18n="concept">Концепт</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="progress">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow" data-i18n="progress.eyebrow">Прогресс</p>
+        <h2 class="h2" data-i18n="progress.h2">Что уже сделано</h2>
+      </div>
+      <p class="section__aside" data-i18n="progress.aside">Не обещания, а прозрачный статус разработки.</p>
+    </div>
+    <ul class="status">
+      <li><span class="status__n">01</span><div><h3 class="h3" data-i18n="progress.r1t">Оптический ридер собран</h3><p data-i18n="progress.r1d">Рабочий прототип измерительной части: 1182 мВ на полном свету против 142 мВ фона</p></div><span class="badge badge--measured" data-i18n="badge.measured">Измерено</span></li>
+      <li><span class="status__n">02</span><div><h3 class="h3" data-i18n="progress.r2t">Калибровка химии на стандартах глюкозы</h3><p data-i18n="progress.r2d">Настройка реакции и повторяемости</p></div><span class="badge badge--work" data-i18n="badge.work">В работе</span></li>
+      <li><span class="status__n">03</span><div><h3 class="h3" data-i18n="progress.r3t">Испытания на реальных напитках против эталона</h3><p data-i18n="progress.r3d">Сравнение на разных типах напитков</p></div><span class="badge badge--work" data-i18n="badge.work">В работе</span></li>
+      <li><span class="status__n">04</span><div><h3 class="h3" data-i18n="progress.r4t">Приложение</h3><p data-i18n="progress.r4d">Сценарии и интерфейс результата</p></div><span class="badge badge--concept" data-i18n="badge.concept">Концепт</span></li>
+    </ul>
+    <p class="promise"><svg class="ico ico--pass" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.500 7-10V6Z"/><path d="m9 12 2 2 4-4"/></svg><span data-i18n="progress.promise">Мы публикуем результаты, включая неудачные</span></p>
+  </div>
+</section>
+
+<section class="section section--tint" id="who">
+  <div class="container">
+    <p class="eyebrow" data-i18n="who.eyebrow">Для кого</p>
+    <h2 class="h2" data-i18n="who.h2">Ясность нужна всем,<br>решения — разные.</h2>
+    <div class="cards cards--3 cards--tall">
+      <article class="card card--soft">
+        <span class="card__num">01</span>
+        <span class="card__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14ZM5 19l7-7"/></svg></span>
+        <h3 class="h3" data-i18n="who.c1t">Для тех, кто следит за сахаром</h3>
+        <p data-i18n="who.c1d">Проверить напиток до первого глотка и принять своё решение.</p>
+      </article>
+      <article class="card card--soft">
+        <span class="card__num">02</span>
+        <span class="card__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.3"/><path d="M17 14a4 4 0 0 1 4 4"/></svg></span>
+        <h3 class="h3" data-i18n="who.c2t">Для семей с диабетом</h3>
+        <p data-i18n="who.c2d">Больше прозрачности в напитках вне дома.</p>
+        <small class="card__warn" data-i18n="who.c2w">информационно, не для расчёта инсулина</small>
+      </article>
+      <article class="card card--soft">
+        <span class="card__num">03</span>
+        <span class="card__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9 5.500 4h13L20 9M4 9v10h16V9M4 9h16M9 19v-5h6v5"/></svg></span>
+        <h3 class="h3" data-i18n="who.c3t">Для кафе</h3>
+        <p data-i18n="who.c3d">Проверять рецептуру и подтверждать обещание гостям.</p>
+        <a class="card__link" href="#business"><span data-i18n="who.c3l">Узнать о пилоте</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark" id="business">
+  <div class="container split">
+    <div>
+      <p class="eyebrow eyebrow--light" data-i18n="biz.eyebrow">Пилот · Астана</p>
+      <h2 class="h2 h2--light" data-i18n="biz.h2">Подтвердите «без сахара» <em>независимой</em> проверкой.</h2>
+      <p class="lead lead--light" data-i18n="biz.lead">Пилот для трёх кафе Астаны, QR-бейдж на меню.</p>
+      <div class="qr">
+        <span class="qr__code" aria-hidden="true"></span>
+        <div><small>Nomix Check</small><strong data-i18n="biz.qr1">Напиток проверен</strong><span data-i18n="biz.qr2">Демо-бейдж · без названия кафе</span></div>
+        <span class="chip chip--concept chip--dark" data-i18n="concept">Концепт</span>
+      </div>
+    </div>
+    <form class="form" id="pilot-form" novalidate>
+      <p class="eyebrow" data-i18n="pilot.eyebrow">Заявка на пилот</p>
+      <h3 class="form__title" data-i18n="pilot.title">Давайте проверим ваше меню</h3>
+      <p class="muted" data-i18n="pilot.sub">Оставьте контакт — обсудим участие и формат.</p>
+      <div class="form__grid">
+        <label><span data-i18n="pilot.f1">Название кафе</span><input name="cafe" required data-i18n-ph="pilot.p1" placeholder="Название"></label>
+        <label><span data-i18n="pilot.f2">Контактное лицо</span><input name="contact" required data-i18n-ph="pilot.p2" placeholder="Имя"></label>
+        <label><span data-i18n="pilot.f3">Телефон или email</span><input name="reach" required data-i18n-ph="pilot.p3" placeholder="+7 или email"></label>
+        <label><span data-i18n="f.city">Город</span>
+          <select name="city" required>
+            <option value="" data-i18n="f.cityph">Выберите город</option>
+            <option data-i18n="city.astana">Астана</option><option data-i18n="city.almaty">Алматы</option><option data-i18n="city.shymkent">Шымкент</option><option data-i18n="city.other">Другой</option>
+          </select></label>
+        <label><span data-i18n="pilot.f5">Число точек</span><input name="venues" type="number" min="1" inputmode="numeric" data-i18n-ph="pilot.p5" placeholder="Например, 2"></label>
+        <label><span data-i18n="pilot.f6">Комментарий</span><textarea name="comment" rows="2" data-i18n-ph="pilot.p6" placeholder="Что хотите проверить?"></textarea></label>
+      </div>
+      <label class="check"><input type="checkbox" name="consent" required><span data-i18n="f.consent">Согласен(на) на обработку персональных данных</span></label>
+      <p class="form__error" role="alert" hidden></p>
+      <button class="btn btn--primary btn--block" type="submit" data-i18n="pilot.submit">Оставить заявку на пилот</button>
+      <p class="form__soon" hidden data-i18n="f.soon">Приём заявок откроется в ближайшие дни.</p>
+      <div class="form__done" hidden><span class="form__ok"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><strong data-i18n="pilot.done1">Заявка отправлена</strong><span data-i18n="pilot.done2">Мы свяжемся с вами.</span></div></div>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="team" hidden>
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow" data-i18n="team.eyebrow">Команда</p>
+        <h2 class="h2" data-i18n="team.h2">Люди за Nomix</h2>
+      </div>
+      <p class="section__aside" data-i18n="team.aside">Междисциплинарная команда — от химии до продукта.</p>
+    </div>
+    <div class="team" id="team-list"></div>
+  </div>
+</section>
+
+<section class="section section--tint" id="faq">
+  <div class="container faq">
+    <div>
+      <p class="eyebrow">FAQ</p>
+      <h2 class="h2" data-i18n="faq.h2">Коротко<br>о главном</h2>
+      <p class="muted" id="faq-contact" hidden><span data-i18n="faq.contact">Не нашли ответ? Напишите нам — отвечаем сами.</span><br><a class="mail" href="#"></a></p>
+    </div>
+    <div class="faq__list">
+      <details open><summary data-i18n="faq.q1">Это медицинский прибор?</summary><p data-i18n="faq.a1">Нет. Nomix проверяет напиток, а не человека.</p></details>
+      <details><summary data-i18n="faq.q2">Какие сахара видит?</summary><p data-i18n="faq.a2">Версия 1: глюкоза и сироп на сахарозе. Фруктозу добавим во второй версии.</p></details>
+      <details><summary data-i18n="faq.q3">Когда можно купить?</summary><p data-i18n="faq.a3">Бета-наборы в 2027 году. Лист ожидания узнает первым.</p></details>
+      <details><summary data-i18n="faq.q4">Сколько будет стоить?</summary><p data-i18n="faq.a4">Ориентир: стартовый набор около $59, один тест около $1,50.</p></details>
+      <details><summary data-i18n="faq.q5">Что с моими данными?</summary><p data-i18n="faq.a5">Используем только для связи о запуске. Отписаться можно в любой момент.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section section--accent" id="waitlist">
+  <div class="container split">
+    <div>
+      <p class="eyebrow eyebrow--light" data-i18n="wl.eyebrow">Первые 300</p>
+      <h2 class="h2 h2--light" data-i18n="wl.h2">Узнай, что<br>в твоём <em>стакане.</em></h2>
+      <p class="lead lead--light" data-i18n="wl.lead">Присоединяйтесь к листу ожидания. Первыми расскажем о тестах и бета-наборах.</p>
+      <p class="ticks"><span data-i18n="wl.t1">Без спама</span><span data-i18n="wl.t2">Отписка в один клик</span></p>
+    </div>
+    <form class="form" id="waitlist-form" novalidate>
+      <div class="form__grid">
+        <label><span data-i18n="wl.f1">Имя</span><input name="name" required autocomplete="given-name" data-i18n-ph="wl.p1" placeholder="Как к вам обращаться"></label>
+        <label><span>Email</span><input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+        <label><span data-i18n="wl.f3">Telegram или телефон</span><input name="reach" data-i18n-ph="wl.p3" placeholder="@username или +7"></label>
+        <label><span data-i18n="f.city">Город</span>
+          <select name="city" required>
+            <option value="" data-i18n="f.cityph">Выберите город</option>
+            <option data-i18n="city.astana">Астана</option><option data-i18n="city.almaty">Алматы</option><option data-i18n="city.shymkent">Шымкент</option><option data-i18n="city.other">Другой</option>
+          </select></label>
+        <label class="form__wide"><span data-i18n="wl.f5">Кто вы</span>
+          <select name="who" required>
+            <option value="" data-i18n="wl.p5">Выберите вариант</option>
+            <option data-i18n="who.o1">Слежу за сахаром</option><option data-i18n="who.o2">Семья с диабетом</option><option data-i18n="who.o3">Спорт</option><option data-i18n="who.o4">Родитель</option><option data-i18n="who.o5">Кафе или бизнес</option><option data-i18n="who.o6">Другое</option>
+          </select></label>
+      </div>
+      <label class="check"><input type="checkbox" name="consent" required><span data-i18n="f.consent">Согласен(на) на обработку персональных данных</span></label>
+      <p class="form__error" role="alert" hidden></p>
+      <button class="btn btn--primary btn--block" type="submit" data-i18n="wl.submit">Встать в лист ожидания</button>
+      <p class="form__soon" hidden data-i18n="wl.soon">Запись в лист ожидания откроется в ближайшие дни.</p>
+      <div class="form__done" hidden><span class="form__ok"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><strong data-i18n="wl.done1">Вы в списке</strong><span data-i18n="wl.done2">Скоро напишем вам.</span></div></div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a class="logo logo--light" href="#top" aria-label="Nomix">
+        <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6 21.4 9.4 17.8 20.4H6.2L2.6 9.4Z" fill="currentColor" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
+        <span class="logo__word">Nomix</span>
+      </a>
+      <p class="footer__tag" data-i18n="footer.tag">Карманный тест сахара для напитков.</p>
+    </div>
+    <div>
+      <h4 data-i18n="footer.nav">Навигация</h4>
+      <a href="#how" data-i18n="nav.how">Как работает</a>
+      <a href="#business" data-i18n="nav.business">Для бизнеса</a>
+      <a href="#team" data-team-link data-i18n="nav.team">Команда</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div id="footer-contacts" hidden>
+      <h4 data-i18n="footer.contacts">Контакты</h4>
+    </div>
+    <p class="footer__place">Nomix Labs<br><span data-i18n="footer.place">Астана · Казахстан</span></p>
+  </div>
+  <div class="container footer__legal">
+    <span>© 2026 Nomix Labs</span>
+    <span data-i18n="footer.legal">Nomix не является медицинским изделием.</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
